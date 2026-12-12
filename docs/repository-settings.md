@@ -11,13 +11,12 @@ or rebuilt. Connects [contributing](../CONTRIBUTING.md), [security](../SECURITY.
 | `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` | How to take part and report problems |
 | `.github/CODEOWNERS` | Requests the maintainer's review on pull requests |
 | `.github/PULL_REQUEST_TEMPLATE.md`, `.github/ISSUE_TEMPLATE/` | What contributors are asked for |
-| `.github/dependabot.yml` | Weekly updates, except the runtimes pinned for verification |
 | `.github/rulesets/main.json` | Branch protection for `main` |
 
 ## Set on GitHub
 
 Description, topics, squash and rebase merges only, branch deletion after merge,
-Discussions on, wiki off, and Dependabot alerts and security updates.
+Discussions on, wiki off. Dependabot is off.
 
 ## Applied when going public
 
