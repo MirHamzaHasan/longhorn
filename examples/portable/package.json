@@ -21,8 +21,8 @@
     "@longhornjs/observability": "workspace:*"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
-    "@types/deno": "^2.7.0",
+    "@types/bun": "^1.4.5",
+    "@types/deno": "^2.7.1",
     "esbuild": "^0.28.2"
   }
 }
